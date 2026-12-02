@@ -1,3 +1,7 @@
+## Authors
+
+This project was developed by YAKINE JEMAI and MEY ABDELKRIM as part of the Web Integration course at ISIMA
+
 # KNOTTY
 
 **Too knotty to handle.**
