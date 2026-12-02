@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://USERNAME.github.io/knotty/sitemap.xml
+Sitemap: https://yaqeen111.github.io/knotty/sitemap.xml

@@ -45,7 +45,7 @@ No installation needed.
 
 ## 🌐 Live Website
 
-https://USERNAME.github.io/knotty/
+https://yaqeen111.github.io/knotty/
 
 ## 📩 Contact
 
